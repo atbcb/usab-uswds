@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import difflib
+import os
 import re
 import sys
 import unicodedata
@@ -130,6 +131,26 @@ class Flattener(HTMLParser):
                 self.tokens.append(Token(n, role, bold, italic, link))
 
 
+_INCLUDE = re.compile(r"\{%-?\s*include_relative\s+(\S+?)\s*-?%\}")
+
+
+def expand_includes(text: str, base: str, depth: int = 0) -> str:
+    """Put each file named by {% include_relative %} in place of the tag, as
+    Jekyll does (the PAR pages are a frame page plus one file per section)."""
+    if depth > 5:
+        return text
+
+    def put(m: re.Match) -> str:
+        path = os.path.join(base, m.group(1))
+        if not os.path.isfile(path):
+            return " "
+        with open(path, encoding="utf-8") as fh:
+            body = fh.read()
+        return expand_includes(body, os.path.dirname(path), depth + 1)
+
+    return _INCLUDE.sub(put, text)
+
+
 def load(path: str, ignore: list[str]) -> Flattener:
     with open(path, encoding="utf-8") as fh:
         text = fh.read()
@@ -137,8 +158,14 @@ def load(path: str, ignore: list[str]) -> Flattener:
         end = text.find("\n---", 3)
         if end != -1:
             text = text[end + 4:]
+    text = expand_includes(text, os.path.dirname(os.path.abspath(path)))
     text = re.sub(r"\{\{.*?\}\}|\{%.*?%\}", " ", text)
     text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    # kramdown reads a <table> or <figure> up to its closing tag; CommonMark
+    # stops at the first blank line and shows the rest as text or code.  Drop
+    # blank lines inside them so both read the same block.
+    text = re.sub(r"<(table|figure)\b.*?</\1>", lambda m: re.sub(r"\n[ \t]*(?=\n)", "", m.group(0)),
+                  text, flags=re.S | re.I)
     # kramdown ends an HTML block at its closing tag; CommonMark only at a
     # blank line.  Add the blank line so Markdown right after </p> still parses.
     text = re.sub(r"(</(?:p|h[1-6]|table|div|ul|ol|blockquote)>[ \t]*\n)(?=[^\n])", r"\1\n", text)
