@@ -742,17 +742,31 @@ table.par caption, table.par-money caption, table.par-prose caption {
 	font-weight: bold;
 	text-align: left;
 }
-table.par thead th, table.par-money thead th, table.par thead par-prose {
+table.par thead th, table.par-money thead th, table.par-prose thead th {
 	padding-left: 1em;
 	padding-right: 1em;
 }
 table.par thead th, table.par-money thead th {
 	color: white;
 	background-color: color(primary);
-  text-align: left;
+	text-align: center;
 }
 table.par th, table.par td, table.par-money th, table.par-money td {
 	border: thin solid color(primary);
+}
+// white lines between the dark blue column headings; the table's outside edge stays blue
+table.par thead th:not(:last-child), table.par-money thead th:not(:last-child) {
+	border-right-color: white;
+}
+// links in the dark blue column headings, e.g. "Liabilities (Note 5)": the normal link blue
+// is the same blue as the background. White with an underline, like the hero callout links
+// (silver for visited links would be too faint on this blue). Links with their own style are
+// left alone: the FY 2023 and FY 2024 Balance Sheets put theirs on a white background.
+table.par thead th a:not([style]), table.par-money thead th a:not([style]) {
+	&:link, &:visited { color: white; text-decoration: underline; }
+	&:hover, &:focus { color: yellow; }
+	&:active { color: aqua; }
+	&:focus { outline-color: white; }
 }
 table.par td {
 	text-align: center;
@@ -781,6 +795,7 @@ table.par-prose thead th {
 	color: black;
 	background-color: color(primary-lighter);
 	border-bottom: medium solid color(primary);
+	text-align: center;
 }
 table.par-prose tbody th {
 	text-align: left;
