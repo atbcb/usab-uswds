@@ -44,12 +44,12 @@ Presented in Table 1 are ABA caseload statistics for FY 2026, as well as compara
         <th scope="row">Complaints Pending (start of FY)</th>
         <td>127</td>
         <td>161</td>
-        <td>237 <span aria-label="estimate">*</span></td>
-        <td>290 <span aria-label="estimate">*</span></td>
+        <td>237 *<span class="usa-sr-only"> (estimate)</span></td>
+        <td>290 *<span class="usa-sr-only"> (estimate)</span></td>
     </tr>
     <tr>
         <th scope="row">Complaints Received</th>
-        <td>201 <span aria-label="estimate">*</span></td>
+        <td>201 *<span class="usa-sr-only"> (estimate)</span></td>
         <td>341</td>
         <td>324</td>
         <td>319</td>
@@ -64,7 +64,7 @@ Presented in Table 1 are ABA caseload statistics for FY 2026, as well as compara
     <tr>
         <th scope="row">Complaints Pending (end of FY)</th>
         <td>161</td>
-        <td>237 <span aria-label="estimate">*</span></td>
+        <td>237 *<span class="usa-sr-only"> (estimate)</span></td>
         <td>290</td>
         <td>371</td>
     </tr></tbody>
