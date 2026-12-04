@@ -5,7 +5,7 @@ Other liabilities account balances as of September 30, 2026 were as follows:
 <table id="tol-fy26" class="par-money">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2">2026</th>
+      <th scope="col" colspan="2">2026</th>
       <th scope="col">Current</th>
       <th scope="col">Non-Current</th>
       <th scope="col">Total</th>

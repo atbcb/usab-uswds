@@ -35,7 +35,7 @@ The reconciliation of Net Cost to Net Outlays as of September 30, 2026:
     </tr>
   <!-- Section: Increase/(Decrease) in Assets -->
     <tr>
-      <th rowspan="2" scope="rowgroup">Increase/(Decrease) in Assets Not Affecting Budgetary Outlays</th>
+      <th rowspan="2" scope="row">Increase/(Decrease) in Assets Not Affecting Budgetary Outlays</th>
       <th scope="row">Accounts Receivable, Net</th>
       <td>0</td>
       <td>516</td>
@@ -49,7 +49,7 @@ The reconciliation of Net Cost to Net Outlays as of September 30, 2026:
     </tr>
   <!-- Section: (Increase)/Decrease in Liabilities -->
     <tr>
-      <th rowspan="4" scope="rowgroup">(Increase)/Decrease in Liabilities Not Affecting Budgetary Outlays</th>
+      <th rowspan="4" scope="row">(Increase)/Decrease in Liabilities Not Affecting Budgetary Outlays</th>
       <th scope="row">Accounts Payable</th>
       <td>369</td>
       <td>90,302</td>
