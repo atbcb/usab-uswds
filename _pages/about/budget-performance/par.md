@@ -44,10 +44,10 @@ permalink: /about/par.html
     - [NOTE 11. RECONCILIATION OF NET OPERATING COST & NET BUDGETARY OUTLAYS](#note-11-reconciliation-of-net-operating-cost--net-budgetary-outlays)
 - [End Notes](#end-notes)
 
+## Agency Head Message
+
 ![United States Access Board circular star seal]({{ site.baseurl }}/images/usab-seal.svg)
 {: .img-grid }
-
-## Agency Head Message
 
 November 13, 2026
 
