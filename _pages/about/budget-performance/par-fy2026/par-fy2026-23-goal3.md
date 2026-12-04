@@ -1,4 +1,4 @@
-## Goal #3: Improve the Accessibility of the Federal Government
+### Goal #3: Improve the Accessibility of the Federal Government
 
 The Access Board’s third strategic goal is supported by three objectives, which are:
 
@@ -6,7 +6,7 @@ The Access Board’s third strategic goal is supported by three objectives, whic
 * Objective 3.2: Improve accessibility of federal information and communication technology through collaboration with other federal agencies.
 * Objective 3.3: Be a model employer of persons with disabilities.
 
-### Background
+#### Background
 
 Improving the accessibility of the federal government is a foundational pillar of the Access Board’s mission. The Rehabilitation Act of 1973 established the Access Board as the sole agency responsible for the enforcement of the Architectural Barriers Act. The ABA requires most buildings designed, constructed, altered, or leased by the federal government—along with certain other federally-financed facilities—to be accessible to and usable by people with disabilities.
 
@@ -22,9 +22,9 @@ While the Access Board continues to successfully execute its ABA-related mandate
 
 In all its work, the Access Board seeks to remove barriers that people with disabilities experience. Nevertheless, the Access Board acknowledges that these outward, public-facing endeavors cannot succeed if it does not also focus its efforts on its own employees. As such, the Access Board continuously strives to be a model employer of people with disabilities, as required under Section 501 of the Rehabilitation Act, in all phases of the employment life cycle—from recruitment and hiring to retention and advancement.
 
-### Summary of Key Accomplishments in FY 2026
+#### Summary of Key Accomplishments in FY 2026
 
-#### ABA Enforcement
+##### ABA Enforcement
 
 With respect to Objective 3.1, during FY 2026 the Access Board received 319 new ABA complaints and closed 238 complaints, which includes 69 complaints where federal agencies (or other facility owner/leaseholder) took corrective action to remediate violations of the applicable accessibility standard.
 
@@ -223,17 +223,17 @@ Table 3 provides similar case closure data about the bases for ABA cases closure
     </tbody>
 </table>
 
-#### Raising Awareness of the ABA Compliance and Enforcement Program
+##### Raising Awareness of the ABA Compliance and Enforcement Program
 
 Aside from ABA enforcement, Objective 3.1 also addresses enhancing awareness of the ABA and the Access Board’s enforcement role. For the benefit of other agencies and the public at large, the Access Board continues to publicize results from its ABA Enforcement Program on its website and social media accounts. In addition, the Access Board now provides information regarding the ABA and ABA enforcement throughout its training programs. This fiscal year, the Access Board provided training on the ABA Enforcement Program at the National ADA Symposium, a meeting of the California Network of ADA Coordinators, and the National American Indian Disability Symposium. The Access Board also provided internal government training to the Department of the Navy and the Department of the Army.
 
 In FY 2026, Access Board staff worked to strengthen relationships with federal agencies, increasing the frequency of communications regarding ongoing cases. The Access Board has also established new relationships with additional federal offices. The Access Board also conducts site inspections for atypical cases where critical information concerning the nature of alleged barriers or the completion of corrective action could not be determined through documentary evidence. In FY 2026, the agency conducted seven site inspections.
 
-#### Government Accountability Office (GAO)
+##### Government Accountability Office (GAO)
 
 In FY 2026, the Access Board continued to work with the GAO to provide information for the General Services Administration (GSA) Buildings’ Compliance with Architectural Barriers Act Engagement (108575). GAO is conducting this work in response to a congressional mandate contained in the Water Resources Development Act, Section 2308, which includes a provision for GAO to report on the compliance under the ABA of all office buildings under the jurisdiction, custody, or control of GSA. GAO’s final report on this engagement did not contain any recommendations for the Access Board.
 
-#### Accessible Information and Communication Technology (ICT) and Federal Agency Collaboration
+##### Accessible Information and Communication Technology (ICT) and Federal Agency Collaboration
 
 With respect to Objective 3.2, Board ICT staff continued leading federal efforts to advance digital accessibility. Congressional activities increased focus on federal agency ICT accessibility and mandated an annual federal agency Section 508 reporting requirement in FY 2023. For each annual report, Board ICT staff partnered with GSA’s Government-wide IT Accessibility Program team and OMB to develop assessment criteria to cover all aspects of Section 508 compliance for federal agencies. In FY 2026, the Board partnered with GSA and OMB to assist agency representatives in their efforts to collect data and responses for the assessment. After the agency response period closes, the Board will again partner with GSA and OMB to analyze agency responses, identify trends from previous reports, and draft recommendations for the FY 2026 Government-wide Section 508 Assessment report to Congress.
 
@@ -245,7 +245,7 @@ In FY 2024, the Access Board released a new Baseline for Electronic Documents an
 
 Related to the Baseline Portfolio, the Access Board assisted DHS with updates to the Trusted Tester methodology for web content to ensure alignment to the Baseline for Web. Contributions included review of updated test instructions, testing tool updates, training content, and resolution of issues submitted by Trusted Testers.
 
-#### Model Employer of People with Disabilities
+##### Model Employer of People with Disabilities
 
 The federal government, as the nation’s largest employer, has a special responsibility to lead by example in including people with disabilities in the workforce. The Access Board prides itself on its history of inclusiveness in employment. It is part of who the Access Board is as an agency, and the Access Board will continue this effort as it moves forward to be a model employer of people with disabilities (Objective 3.3).
 

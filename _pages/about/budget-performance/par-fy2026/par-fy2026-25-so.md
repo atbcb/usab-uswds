@@ -1,4 +1,4 @@
-## Stewardship Objective: Improve Agency Systems and Modernize Operations
+### Stewardship Objective: Improve Agency Systems and Modernize Operations
 
 The Access Board’s stewardship objective/goal is supported by three objectives, which are:
 
@@ -6,7 +6,7 @@ The Access Board’s stewardship objective/goal is supported by three objectives
 * Objective 5.2: Use tools and internal systems to consolidate and retain agency knowledge.
 * Objective 5.3: Update agency policies, procedures, and administrative regulations.
 
-### Background
+#### Background
 
 The Modernizing Government Technology Act directs federal agencies to actively pursue improvements in operational efficiency and public service delivery. Meeting this mandate requires adopting scalable technology solutions that keep pace with both internal demands and the public's expectations for digital engagement. The Access Board advances this goal by requiring centralized identity management systems—platforms engineered for security while remaining flexible enough to integrate across diverse applications and commonly used tools.
 
@@ -14,9 +14,9 @@ Behind this integration lies a dual purpose: safeguarding user access and simpli
 
 This work reflects a wider push across federal IT: standardizing enterprise platforms, tightening governance, and cutting the redundancies that slow agencies down and expose them to risk. Legacy systems present a particular challenge, often compromising both security and performance. Replacing them is a strategic priority for the Access Board, one that positions its infrastructure to meet the demands of modern government operations.
 
-### Summary of Key Accomplishments in FY 2026
+#### Summary of Key Accomplishments in FY 2026
 
-#### IT Modernization
+##### IT Modernization
 
 In FY 2026, the Access Board achieved substantial progress in strengthening its cybersecurity posture, modernizing its technology infrastructure, and advancing self-sufficiency across its IT operations. A cornerstone of this progress was the implementation of a phishing simulation program designed to improve staff awareness and strengthen the agency's first line of defense against social engineering threats. In parallel, the Board advanced compliance with several federal cybersecurity mandates, including Executive Order 14028, Executive Order M-26-15, Binding Operational Directive 25-01, and Binding Operational Directive 26-04, reinforcing the agency's commitment to national cybersecurity standards and proactive risk management. As part of this effort, the Board continued to mature its Zero Trust architecture, strengthening identity verification, access controls, and continuous monitoring across agency systems to ensure that trust is never assumed and every access request is properly authenticated, authorized, and encrypted.
 
@@ -28,7 +28,7 @@ Advancing its commitment to self-reliance, the Board developed and deployed new 
 
 Finally, the Board established major new governance frameworks, including a comprehensive artificial intelligence policy, reflecting its commitment to responsible technology adoption and sound governance. Collectively, these achievements reflect the Access Board's sustained progress toward a more secure, agile, and self-sufficient IT environment—one capable of meeting the evolving demands of both the agency and the public it serves. The stated goals and Objectives 5.1 and 5.2. are thus met or exceeded through the initiatives outlined above.
 
-#### Updated Policies and Guidance
+##### Updated Policies and Guidance
 
 To support Objective 5.3, the Access Board made considerable progress in FY 2026 by reviewing and developing IT and cybersecurity policies and continued updating any existing ones as required. During FY 2027, OIT will review and, if necessary, implement new policies to accommodate new federal mandates and other OIT initiatives.
 

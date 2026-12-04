@@ -1,3 +1,6 @@
+#### NOTE 6. OTHER LIABILITIES
+
+Other liabilities account balances as of September 30, 2026 were as follows:
 
 <table id="tol-fy26" class="par-money">
   <thead>

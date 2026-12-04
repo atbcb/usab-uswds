@@ -1,3 +1,6 @@
+#### NOTE 4. PROPERTY, PLANT, AND EQUIPMENT, NET
+
+Schedule of General Property, Plant, and Equipment, Net as of September 30, 2026:
 
 <table id="tgppen-26" class="par-money">
   <thead>

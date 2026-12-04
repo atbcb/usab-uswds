@@ -1,4 +1,4 @@
-## Goal #2: Provide Education and Information on the Importance and Implementation of Accessible Design
+### Goal #2: Provide Education and Information on the Importance and Implementation of Accessible Design
 
 The Access Board’s second strategic goal is supported by four objectives, which are:
 
@@ -7,13 +7,13 @@ The Access Board’s second strategic goal is supported by four objectives, whic
 * Objective 2.3: Create educational materials to promote understanding of accessible design.
 * Objective 2.4: Use stakeholders' feedback to improve our information services.
 
-### Background
+#### Background
 
 The Access Board provides technical assistance (TA) to the public on its guidelines and standards and with other aspects of accessible design through a TA hotline, TA inboxes, published guide documents, and webinars and training. The agency responds to thousands of TA inquiries each year via phone and e-mail. In recent years, the Access Board’s website has also become a well-utilized resource on accessible design. Users of the website can, among other things, view the Access Board’s accessibility guidelines and standards, as well as animations, which illustrate the rationale behind the guidelines and standards and demonstrate how accessible features are used by individuals with disabilities. All published materials are downloadable in accessible formats. Collectively, the Access Board’s TA services play a critical role in assisting design professionals, governmental jurisdictions, people with disabilities, and other stakeholders understand and apply accessible design requirements.
 
-### Summary of Key FY 2026 Accomplishments
+#### Summary of Key FY 2026 Accomplishments
 
-#### Technical Assistance
+##### Technical Assistance
 
 The Access Board’s TA program is a signature service to the public, enabling the agency to achieve Objectives 2.1 and 2.2. Inquiries are fielded through the Access Board’s TA phone line and via e-mail. TA helps improve understanding of accessibility requirements and their application to specific, real challenges faced by members of the public. In FY 2026, Board staff managed over 3,600 TA inquiries, representing a 12% decrease from FY 2025. The decrease in TA inquiries was expected when compared to FY 2025.
 
@@ -21,7 +21,7 @@ There was an extended government shutdown at the beginning of FY 2026, due to a 
 
 Central to the agency’s technical assistance services, Board staff use an internal Knowledge Management System (KMS) to efficiently track and manage inquiries. Inquiries and staff answers are categorized and documented in the KMS. Unique and challenging questions requiring additional consideration and research are marked for review and discussed during weekly staff meetings. This information serves as a learning opportunity for technical staff and to gain consensus. Final answers are then documented in the KMS, with hyperlinked references to relevant agency materials, citations, responses to past TA inquiries, and notations about accessibility or design issues. KMS data is also regularly analyzed to help reveal important technical assistance trends, hot topics, and incorporated into training, educational materials, and in some cases, rulemaking.
 
-#### TA Guidance
+##### TA Guidance
 
 As part of its TA program, the agency develops educational materials (Objective 2.3) to help explain various aspects of its guidelines under the ADA, ABA, and other laws. The agency’s issuance of guidance documents and other TA documents further illustrate the practical application of relevant existing ADA and ABA Accessibility Guidelines. Additional documents include recommendations and best practices to improve access to a site, building, facility, space, element, or service. Board staff produce informative animations that help design professionals understand the reason and method for applying the ADA and ABA Accessibility Standards. The agency’s website provides a complete list of its [guidance documents]({{ site.baseurl }}/guidance.html) (including animations and videos) and its [TA documents]({{ site.baseurl }}/tad/).
 
@@ -29,11 +29,11 @@ The Access Board provides publicly available guides/technical bulletins that cov
 
 Board staff have also been developing clarifying images to explain complex technical assistance situations. An internal archive has been created, allowing all technical staff to use the images to better explain requirements that can be difficult to describe verbally.
 
-#### Other Technical Assistance and Resources
+##### Other Technical Assistance and Resources
 
 The Access Board achieves Objective 2.3 through other efforts, such as collaborations, resources, and public communication. In FY 2026, Board staff accomplished several interagency collaborations, including in-depth technical assistance to the Economic Development Administration (EDA), GSA, National Park Service (NPS), Architect of the Capitol (AOC), Federal Emergency Management Agency (FEMA), and a partnership with Amtrak to continuously facilitate accessibility improvements as rail cars are updated. The Access Board also provided IT Industry Council (ITIC), the maintainers of the Voluntary Product Accessibility Template (VPAT), with suggestions for improving their template and correction of errors. The VPAT is commonly used by IT product vendors to indicate the product's conformance to Section 508 technical requirements.
 
-#### Access Board Website
+##### Access Board Website
 
 In FY 2026, the Access Board continued refining and updating the agency website as the national resource on ADA and ABA accessible design, Section 508 of the Rehabilitation Act, and other accessibility provisions. Through this site, the Access Board provides updates to federal agencies and members of the public on rulemaking, research, ABA enforcement, training, technical assistance, and other programs.
 
@@ -41,7 +41,7 @@ The Access Board routinely contributes to accessibility guidance and program dev
 
 The Access Board also improved the print versions of its web pages by updating the website’s print styles. This is a best practice for accessibility as it removes the labor required to create PDF versions of existing web pages.
 
-#### Agency-Sponsored Trainings and Webinars
+##### Agency-Sponsored Trainings and Webinars
 
 The Access Board hosts two series of accessibility webinars—a built environment series and a Section 508 Information and Communication Technology (ICT) series—and provides a wide range of training at local and national conferences for specific audiences throughout the year. In FY 2026, the training plan focused on the following:
 
@@ -54,7 +54,7 @@ The training program has historically scheduled twelve built environment webinar
 
 Three webinars were cancelled due to lack of appropriated funding, which resulted in an extended government shutdown. Overall, the number of training and webinars completed (60) decreased by 9% compared to FY 2025, and subsequently, the total number of participants (over 11,738) also decreased by 19% this year over FY 2025. The lack of appropriated funding at the beginning of the fiscal year adversely impacted overall training numbers.
 
-#### Facilitated Webinars
+##### Facilitated Webinars
 
 The Access Board’s monthly webinars for the built and digital environments continue to be a valuable resource for disseminating technical information on accessibility guidelines and standards to a broad range of audiences. Participants are provided with the option to join live or to later view archived recordings posted on the website. Currently, the Access Board hosts a catalog of 188 archived webinars. Additionally, there are 14 self-paced, archived webinars that offer continuing education credits (CEUs).
 

@@ -1,11 +1,11 @@
-## Goal #4: Promote Accessibility Throughout Society
+### Goal #4: Promote Accessibility Throughout Society
 
 The Access Board’s fourth strategic goal is supported by two objectives, which are:
 
 * Objective 4.1: Identify accessibility barriers, emerging issues, and stakeholder priorities through outreach, partnerships, observations, and engagement activities.
 * Objective 4.2: Promote access and accessibility by addressing issues beyond existing guidelines and standards through education, technical assistance, collaboration, and information sharing.
 
-### Background
+#### Background
 
 The United States is a world leader in accessibility for people with disabilities. As the federal agency statutorily tasked with promoting accessibility throughout all segments of society, the Access Board works extensively to bring awareness to accessibility laws and regulations, and to highlight opportunities to enhance the quality of life for individuals with disabilities through the implementation of accessible design. This work includes activities such as holding in-person and virtual public events (town hall meetings and listening sessions, among others); speaking at national and international conferences; meetings with national organizations and international delegates and officials; and delivering information via its public communication channels to a wide range of stakeholders and audiences.
 
@@ -15,15 +15,15 @@ During FY 2026, the Office of the Executive Director (OED) expanded the agency's
 
 Throughout FY 2026, Board staff also expanded the agency's visibility through conference exhibits, resource tables, outreach materials, and stakeholder engagement activities at national and regional events. These efforts increased awareness of Board programs, technical assistance services, rulemaking activities, and accessibility resources while strengthening relationships with federal agencies, state and local governments, disability organizations, industry representatives, Tribal Nations, and international partners.
 
-### Summary of Key Accomplishments in FY 2026
+#### Summary of Key Accomplishments in FY 2026
 
-#### Public Events and Engagement
+##### Public Events and Engagement
 
 During FY 2026, the Governing Board met in January, May, and July 2026. The Board's planned October 2025 meeting was cancelled due to the government shutdown at the beginning of the fiscal year. The January meeting was conducted virtually, while the May meeting was held in Providence, Rhode Island, and the July meeting was conducted in a hybrid format in Washington, DC. Formal Board sessions remained open to the public through live web streams, and archival recordings continue to be available through the Board's [website]({{ site.baseurl }}/) and [YouTube channel](https://www.youtube.com/channel/UC5tRWTtV5eSw68N3tSpmyWw).
 
 During the July 2026 Board meeting, Board Members participated in accessibility observations and discussions at the Library of Congress. Board Members met with Library leadership and accessibility staff to learn about ongoing efforts to improve access to exhibits, collections, research services, and digital resources for visitors and researchers with disabilities. The visit provided an opportunity to observe accessibility initiatives within one of the nation's largest cultural and research institutions and exchange information on accessibility practices and emerging challenges. These activities supported Objectives 4.1 and 4.2 by increasing awareness of accessibility issues that extend beyond traditional regulatory activities and by strengthening partnerships across the federal government.
 
-#### Annual Out-of-Town Board Meeting and Town Hall
+##### Annual Out-of-Town Board Meeting and Town Hall
 
 During the May 2026 Board meeting in Providence, Rhode Island, the Board conducted its annual out-of-town meeting and community engagement activities to better understand the state of accessibility throughout Rhode Island and provide resources to local stakeholders. Building upon outreach and planning activities conducted during FY 2025, Board Members and staff participated in meetings, panel discussions, accessibility observations, demonstrations, site visits, and stakeholder roundtables with state and local government officials, Tribal leaders, disability organizations, transportation providers, cultural institutions, veterans’ organizations, business leaders, and members of the public.
 
@@ -43,7 +43,7 @@ These activities directly supported Objective 4.1 by helping the Board identify 
 
 These engagements also provided significant value by enabling Board Members and staff to observe accessibility issues firsthand and gather perspectives from stakeholders in diverse geographic and operational settings, strengthening the Board's ability to synthesize emerging issues and apply those insights to policy development, technical assistance, and future rulemaking efforts.
 
-#### Planning for the 2027 Out-of-Town Board Meeting
+##### Planning for the 2027 Out-of-Town Board Meeting
 
 Throughout FY 2026, Board staff also began preparation for the April 2027 Board meeting in Nashville, Tennessee. In July 2026, staff conducted a week-long planning visit and met with more than 30 disability leaders, local and state officials, transportation providers, emergency management personnel, accessibility professionals, and community organizations to identify engagement opportunities and accessibility topics of importance to the region.
 
@@ -51,7 +51,7 @@ The planning visit included discussions and observations focused on accessible t
 
 These planning activities support Objectives 4.1 and 4.2 by ensuring that future out-of-town Board meetings continue to engage diverse communities, highlight emerging accessibility issues and innovations, and provide meaningful opportunities for the public to inform the Board's outreach, technical assistance, and policy efforts.
 
-#### Presentations and Stakeholder Engagements
+##### Presentations and Stakeholder Engagements
 
 To further achieve Objectives 4.1 and 4.2, Board staff provided presentations, trainings, and stakeholder engagement activities across federal, state, local, Tribal, nonprofit, academic, and industry sectors. Through conferences, symposiums, webinars, technical assistance programs, and partnership activities, staff shared information related to the ADA and ABA Accessibility Standards, Section 508, PROWAG, accessible transportation, medical diagnostic equipment, historic facilities, voting accessibility, artificial intelligence, and emerging accessibility issues. These engagements expanded awareness of accessibility requirements while providing opportunities to identify barriers, implementation challenges, and emerging trends.
 
@@ -71,7 +71,7 @@ Working in partnership with the Office of General Counsel, the ADA National Netw
 
 These presentations and stakeholder engagements supported Objective 4.1 by helping the Board identify accessibility barriers, stakeholder priorities, and emerging issues across diverse sectors and communities. They also supported Objective 4.2 by increasing awareness of accessibility requirements and expanding access to the Board's technical assistance, training resources, and subject matter expertise.
 
-#### National and Federal Partnership Engagements
+##### National and Federal Partnership Engagements
 
 To further advance Objectives 4.1 and 4.2, the Access Board continued strengthening partnerships with federal agencies, disability organizations, Tribal Nations, and national stakeholder networks. These engagements expanded awareness of the Board's resources and technical assistance capabilities while providing valuable opportunities to identify emerging accessibility challenges, share promising practices, and support accessibility initiatives across diverse communities.
 
@@ -81,7 +81,7 @@ In May 2026, the Access Board co-sponsored the annual Interagency Accessibility 
 
 During FY 2026, the Public Affairs Specialist served on the planning committee for the Federal Disability Employment Leadership Community in partnership with the Department of Labor's Office of Disability Employment Policy. The Access Board also hosted the community's annual in-person meeting in July 2026 in conjunction with the Board's July Board meeting and observance of the 36th anniversary of the Americans with Disabilities Act. This event brought together federal disability leaders to discuss accessibility, disability employment, and workforce participation across government.
 
-#### International Engagement and Accessibility Collaboration
+##### International Engagement and Accessibility Collaboration
 
 The Access Board continued to advance international accessibility collaboration throughout FY 2026 through participation in global conferences, accessibility standards activities, and engagement with international accessibility leaders. These efforts supported the exchange of promising practices, strengthened international partnerships, and reinforced the Board's role as a recognized resource on accessibility standards, technical assistance, and public engagement.
 
@@ -101,7 +101,7 @@ These efforts supported accessibility assessments, stakeholder engagement, techn
 
 These international engagements supported Objective 4.1 by helping the Board identify emerging accessibility trends, innovations, and practices from around the world. They also supported Objective 4.2 by strengthening the Board's leadership role within the global accessibility community and increasing awareness of U.S. accessibility standards, policies, and technical assistance resources.
 
-#### Public Communication
+##### Public Communication
 
 The Access Board has several external communication channels to provide information on accessibility guidelines and standards, services and programs, news updates, and accessible design resources. These channels provide opportunities for stakeholders to be informed of relevant agency activities (Objective 4.1), and for all members of the public to understand barriers to accessibility beyond the Board’s guidelines and standards (Objective 4.2).
 

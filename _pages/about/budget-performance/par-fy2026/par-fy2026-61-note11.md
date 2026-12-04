@@ -1,3 +1,8 @@
+#### NOTE 11. RECONCILIATION OF NET OPERATING COST & NET BUDGETARY OUTLAYS
+
+The reconciliation of net outlays, presented on a budgetary basis, and the net cost, presented on an accrual basis, provides an explanation of the relationship between budgetary and financial accounting information.
+
+The reconciliation of Net Cost to Net Outlays as of September 30, 2026:
 
 <table id="trncno26" class="par-money">
   <thead>
@@ -13,9 +18,9 @@
   <tbody>
     <tr>
       <th scope="row" colspan="2">Net Operating Cost (Revenue) Reported on Statement of Net Cost</th>
-      <td>$3,778,996</td>
-      <td>$6,167,668</td>
-      <td>$9,946,664</td>
+      <td><strong>$3,778,996</strong></td>
+      <td><strong>$6,167,668</strong></td>
+      <td><strong>$9,946,664</strong></td>
     </tr>
   </tbody>
 
@@ -93,7 +98,9 @@
       <td>$11,413,508</td>
     </tr>
     <tr>
-      <th scope="row" colspan="4">Budgetary Agency Outlays, Net</th>
+      <th scope="row" colspan="2">Budgetary Agency Outlays, Net</th>
+      <td>$0</td>
+      <td>$0</td>
       <td>$11,413,508</td>
     </tr>
   </tfoot>

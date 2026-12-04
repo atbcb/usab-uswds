@@ -1,3 +1,6 @@
+#### NOTE 3. ACCOUNTS RECEIVABLE, NET
+
+Accounts receivable balances as of September 30, 2026 were as follows:
 
 <table class="par-money" id="tbs-2026-accounts-receivable">
   <thead>
@@ -26,3 +29,7 @@
     </tr>
   </tfoot>
 </table>
+
+The accounts receivable is primarily made up of employee receivable.
+
+Historical experience has indicated that the majority of the receivables are collectible. There are no material uncollectible accounts as of September 30, 2026 and 2025.
