@@ -1,0 +1,3 @@
+pdfplumber>=0.11      # text, fonts, positions, drawings, links, ruled tables (MIT)
+pikepdf>=8.0          # tag tree (headings, lists, tables, alt text) of tagged PDFs (MPL-2.0)
+markdown-it-py>=3.0   # only for evaluate.py / regress.py (MIT)
