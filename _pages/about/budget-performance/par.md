@@ -24,8 +24,6 @@ permalink: /about/par.html
 - [Agency Head Message](#agency-head-message)
 - [Performance Report](#performance-report)
 - [Independent Auditor's Report  and  Financial Statements](#independent-auditors-report--and--financial-statements)
-  - [For the Fiscal Year Ended  September 30, 2026](#for-the-fiscal-year-ended--september-30-2026-1)
-    - [Prepared by  Brown & Company CPAs and Management Consultants, PLLC  November 13, 2026](#prepared-by--brown--company-cpas-and-management-consultants-pllc--november-13-2026-1)
 - [Financial Statements and Notes](#financial-statements-and-notes)
   - [Balance Sheet](#balance-sheet)
   - [Statement of Net Cost](#statement-of-net-cost)
@@ -153,13 +151,13 @@ The [accompanying notes](#notes-to-the-financial-statements) are an integral par
 
 {% include_relative par-fy2026/par-fy2026-56-note6.md %}
 
-{% include_relative par-fy2026/par-fy2026-56-note7.md %}
+{% include_relative par-fy2026/par-fy2026-57-note7.md %}
 
-{% include_relative par-fy2026/par-fy2026-56-note8.md %}
+{% include_relative par-fy2026/par-fy2026-58-note8.md %}
 
-{% include_relative par-fy2026/par-fy2026-56-note9.md %}
+{% include_relative par-fy2026/par-fy2026-59-note9.md %}
 
-{% include_relative par-fy2026/par-fy2026-56-note10.md %}
+{% include_relative par-fy2026/par-fy2026-60-note10.md %}
 
 {% include_relative par-fy2026/par-fy2026-61-note11.md %}
 
