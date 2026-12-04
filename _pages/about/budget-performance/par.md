@@ -21,10 +21,6 @@ permalink: /about/par.html
 
 ### Table of Contents
 
-- [Performance and Accountability Report, Independent Auditor's Report, and Financial Statements](#performance-and-accountability-report-independent-auditors-report-and-financial-statements)
-  - [For the Fiscal Year Ended  September 30, 2026](#for-the-fiscal-year-ended--september-30-2026)
-    - [Prepared By  Brown & Company CPAs and Management Consultants, PLLC  November 13, 2026](#prepared-by--brown--company-cpas-and-management-consultants-pllc--november-13-2026)
-  - [Table of Contents](#table-of-contents)
 - [Agency Head Message](#agency-head-message)
 - [Performance Report](#performance-report)
 - [Independent Auditor's Report  and  Financial Statements](#independent-auditors-report--and--financial-statements)
@@ -48,10 +44,10 @@ permalink: /about/par.html
     - [NOTE 11. RECONCILIATION OF NET OPERATING COST & NET BUDGETARY OUTLAYS](#note-11-reconciliation-of-net-operating-cost--net-budgetary-outlays)
 - [End Notes](#end-notes)
 
-## Agency Head Message
-
 ![United States Access Board circular star seal]({{ site.baseurl }}/images/usab-seal.svg)
 {: .img-grid }
+
+## Agency Head Message
 
 November 13, 2026
 
