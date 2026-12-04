@@ -1,0 +1,39 @@
+## Stewardship Objective: Improve Agency Systems and Modernize Operations
+
+The Access Board’s stewardship objective/goal is supported by three objectives, which are:
+
+* Objective 5.1: Use data and technology to enhance operations and services.
+* Objective 5.2: Use tools and internal systems to consolidate and retain agency knowledge.
+* Objective 5.3: Update agency policies, procedures, and administrative regulations.
+
+### Background
+
+The Modernizing Government Technology Act directs federal agencies to actively pursue improvements in operational efficiency and public service delivery. Meeting this mandate requires adopting scalable technology solutions that keep pace with both internal demands and the public's expectations for digital engagement. The Access Board advances this goal by requiring centralized identity management systems—platforms engineered for security while remaining flexible enough to integrate across diverse applications and commonly used tools.
+
+Behind this integration lies a dual purpose: safeguarding user access and simplifying day-to-day operations. The Office of Information Technology (OIT) underpins this work, supplying the resources needed to strengthen agency systems and advance the Board's broader modernization agenda. The result is an infrastructure built for resilience and adaptability, one capable of evolving alongside government and public needs alike.
+
+This work reflects a wider push across federal IT: standardizing enterprise platforms, tightening governance, and cutting the redundancies that slow agencies down and expose them to risk. Legacy systems present a particular challenge, often compromising both security and performance. Replacing them is a strategic priority for the Access Board, one that positions its infrastructure to meet the demands of modern government operations.
+
+### Summary of Key Accomplishments in FY 2026
+
+#### IT Modernization
+
+In FY 2026, the Access Board achieved substantial progress in strengthening its cybersecurity posture, modernizing its technology infrastructure, and advancing self-sufficiency across its IT operations. A cornerstone of this progress was the implementation of a phishing simulation program designed to improve staff awareness and strengthen the agency's first line of defense against social engineering threats. In parallel, the Board advanced compliance with several federal cybersecurity mandates, including Executive Order 14028, Executive Order M-26-15, Binding Operational Directive 25-01, and Binding Operational Directive 26-04, reinforcing the agency's commitment to national cybersecurity standards and proactive risk management. As part of this effort, the Board continued to mature its Zero Trust architecture, strengthening identity verification, access controls, and continuous monitoring across agency systems to ensure that trust is never assumed and every access request is properly authenticated, authorized, and encrypted.
+
+The Board also completed the full migration of its data center to the Azure cloud, marking a major milestone in the agency's infrastructure modernization strategy. This transition eliminated the agency's reliance on physical, on-premises servers, reducing associated maintenance costs while significantly improving system scalability, availability, and disaster recovery capabilities. The move to Azure also enhanced the Board's security posture by centralizing monitoring and enabling faster deployment of patches, updates, and configuration changes across the environment. Complementing this effort, outdated on-premises servers were migrated to new Windows server environments, ensuring continued compatibility, support, and security for legacy applications that remain in use.
+
+In addition to the cloud migration, the Board undertook a comprehensive overhaul of its network infrastructure, deploying entirely new network hardware to replace aging equipment that had reached or was approaching end-of-life status. This upgrade improved network reliability, throughput, and security while reducing the risk of outages or vulnerabilities associated with unsupported legacy equipment. As part of this initiative, end-of-life network printers were also identified and replaced, alongside a broader refresh of agency hardware, including laptops, monitors, and other IT peripherals—ensuring staff have access to reliable, secure, and up-to-date equipment to support their work.
+
+Advancing its commitment to self-reliance, the Board developed and deployed new in-house applications, including the Complaint Tracking System (CTS) and the Travel & Training Tracker, while also establishing an in-house help desk system to support staff more efficiently and reduce dependency on external service providers. This shift toward internal capability was further reinforced by the closeout of long-term legacy contracts and the consolidation of existing contracts, generating significant budgetary savings and streamlining vendor relationships. New contract awards were also executed to support the agency's evolving technology needs. Additionally, the Board implemented emergency phone lines and an e-fax solution, further strengthening operational continuity and communication capabilities.
+
+Finally, the Board established major new governance frameworks, including a comprehensive artificial intelligence policy, reflecting its commitment to responsible technology adoption and sound governance. Collectively, these achievements reflect the Access Board's sustained progress toward a more secure, agile, and self-sufficient IT environment—one capable of meeting the evolving demands of both the agency and the public it serves. The stated goals and Objectives 5.1 and 5.2. are thus met or exceeded through the initiatives outlined above.
+
+#### Updated Policies and Guidance
+
+To support Objective 5.3, the Access Board made considerable progress in FY 2026 by reviewing and developing IT and cybersecurity policies and continued updating any existing ones as required. During FY 2027, OIT will review and, if necessary, implement new policies to accommodate new federal mandates and other OIT initiatives.
+
+In accordance with OPM’s “Issuance of Regulations on Performance Appraisal for General Schedule, Prevailing Rate, and Certain Other Employees” that amends subpart B of part 430 of title 5, Code of Federal Regulations, the Access Board has updated its general schedule performance management guidance and processes. These reforms are intended to strengthen confidence in federal performance management, improve accountability, support mission execution, and reinforce a culture of excellence.
+
+On September 23, 2026, the Access Board issued updated regulations for the processing of requests under the Freedom of Information Act (FOIA). [91 FR 60308](https://www.federalregister.gov/documents/2026/09/23/2026-19448/revision-of-freedom-of-information-act-regulations). The agency’s FOIA regulations, at 36 C.F.R. Part 1120, have not been updated since 1990. This proposed rule streamlines the language of several procedural provisions; updates procedures consistent with current technology; incorporates changes required by amendments to FOIA under the OPEN Government Act of 2007 and the FOIA Improvement Act of 2016 and developments in case law; and conforms to Department of Justice guidelines for agency FOIA regulations.
+
+Finally, the Access Board continues working to enhance its privacy program. This includes collaborating closely with OIT to strengthen protocols for addressing privacy incidents and data breaches. In FY 2026, the Access Board reviewed and updated several policies and developed new policies, including a policy for the handling of controlled unclassified information. In September 2026, the Access Board entered into a contract for an external assessment of its privacy program that is expected to be completed in late 2026 or early 2027.
