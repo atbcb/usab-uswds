@@ -25,9 +25,9 @@ The ABA covers a wide range of facilities, including U.S. Post Offices, Veterans
 
 Several years after the ABA had become law, Congress observed that compliance was uneven and that no initiatives to create federal design standards for accessibility were underway. As Congress developed the Rehabilitation Act of 1973, it decided to include Section 502, which created the U.S. Access Board (originally named the Architectural and Transportation Barriers Compliance Board) and charged the agency with issuing [ABA Accessibility Standards](https://www.access-board.gov/aba/) and leading the [ABA compliance and enforcement program](https://www.access-board.gov/enforcement/). The ABA Standards provide scoping and technical requirements that cover specifications for ramps, parking, doors, elevators, restrooms, assistive listening systems, fire alarms, signs, and other accessible building elements. 
 
-To this day, the Board continues to enforce the ABA through the investigation of complaints. Individuals may file an ABA complaint using the [Board’s Online ABA Complaint Form](https://access-board.my.site.com/s/) or by email or mail.  
+To this day, the Board continues to enforce the ABA through the investigation of complaints. Individuals may file an ABA complaint using the [Board’s Online ABA Complaint Form](https://www.access-board.gov/enforcement/file-complaint.html#/) or by email or mail.  
 
-1. [Online ABA Complaint Form](https://cts.access-board.gov/formsiq/form.do?form_name=ABA%20Complaint%20Form%20-%20Facility%20Information);  
+1. [Online ABA Complaint Form](https://www.access-board.gov/enforcement/file-complaint.html#/);  
 2. Email to [enforce@access-board.gov](mailto:enforce@access-board.gov);  
 3. Mail to:  
 

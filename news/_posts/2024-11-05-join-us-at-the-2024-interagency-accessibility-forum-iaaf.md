@@ -24,4 +24,4 @@ The Access Board will be providing opening remarks and presenting several sessio
 
 For more details on the two-day event, visit the [2024 IAAF Agenda](https://www.section508.gov/iaaf/archives/agenda-2024/). 
 
-[Register](https://gsa.zoomgov.com/webinar/register/WN_yaSOMGmlTaGHzPPkyV7doA#/registration) to join us for the 2024 Interagency Accessibility Forum. Registration is free and available through the morning of Thursday, November 14.
+Register to join us for the 2024 Interagency Accessibility Forum. Registration is free and available through the morning of Thursday, November 14.

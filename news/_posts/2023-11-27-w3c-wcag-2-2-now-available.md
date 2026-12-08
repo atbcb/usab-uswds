@@ -9,7 +9,7 @@ excerpt: The Access Board congratulates the Web Accessibility Initiative (WAI)
   (which added 17 Success Criteria to WCAG 2.0) and includes links to supporting
   documents that explain how to make web content more accessible to a wider
   range of people with disabilities . . .
-image: https://www.w3.org/cms-uploads/Hero-illustrations/groups.svg
+image: /images/uploads/w3c-groups.svg
 image_alt_text: Stylized graphic of W3C logo being assembled and lifted into
   place by three people.  A dark-skinned man in a red shirt sits on the left
   with a laptop.  In the middle, a medium skinned woman covered head to toe in
