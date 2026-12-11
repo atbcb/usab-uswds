@@ -1,0 +1,22 @@
+---
+layout: post
+title: General Services Administration Publishes FY 2026 Governmentwide Section 508 Assessment
+date: 2026-12-11
+excerpt: The General Services Administration (GSA) has released the FY 2026 Section 508 Assessment Report, the fourth annual report on federal compliance with Section 508 of the Rehabilitation Act. While there was an increase in the number of agencies responding to the assessment, the federal government continues to fall short of its legal and statutory obligations to ensure equal access for individuals with disabilities, including federal employees and members of the public . . .
+image: /images/uploads/GSA 250 Star Mark Logo transparent.png
+image_alt_text: GSA 250 star mark logo.
+image_border: false
+featured: true
+---
+
+The General Services Administration (GSA) has released the [FY 2026 Section 508 Assessment Report](https://www.section508.gov/manage/section-508-assessment/2026/reading/), the fourth annual report on federal compliance with Section 508 of the Rehabilitation Act. While there was an increase in the number of agencies responding to the assessment, the federal government continues to fall short of its legal and statutory obligations to ensure equal access for individuals with disabilities, including federal employees and members of the public.
+
+GSA is submitting the Fiscal Year (FY) 2026 Governmentwide Section 508 Assessment as mandated by [Public Law No. 117-328](https://www.congress.gov/bill/117th-congress/house-bill/2617/text) (codified at [29 U.S.C. § 794d-1](https://www.govinfo.gov/content/pkg/USCODE-2022-title29/html/USCODE-2022-title29-chap16-subchapV-sec794d-1.htm)). GSA prepared this report, in consultation with the Office of Management and Budget (OMB) and the U.S. Access Board, and it addresses the report to the Senate Committees on Appropriations and Homeland Security and Governmental Affairs and the House Committees on Appropriations and Oversight and Government Reform.
+
+[More than 1 in 4 adults in the United States have some type of disability](https://www.cdc.gov/media/releases/2024/s0716-Adult-disability.html). With billions of federal website visits each year, the accessibility of federal digital services is a question of whether Americans can access the benefits, services, and information their government provides. This assessment helps to answer that question and to identify specific, actionable steps for improvement. It also helps GSA better target governmentwide support, guidance, and shared solutions to help agencies strengthen accessibility programs and reduce implementation gaps. The FY 2026 Assessment marks the second year under the streamlined assessment criteria framework established in FY 2025, enabling direct year-over-year comparisons. GSA used responses from 69 agencies and 148 components to develop this assessment.
+
+Enacted by Congress at the end of 2022, the Consolidated Appropriations Act, 2023, directs GSA, OMB, and the Access Board to work together to collect and evaluate federal agency data on information and communication technology (ICT) accessibility. The Board aided in the development of the assessment criteria and conducted data analysis for the report. Visit [Governmentwide Section 508 Assessments](https://www.section508.gov/manage/section-508-assessment/) to learn more about the assessment requirements and access prior reports. For questions about the assessment, please contact the GSA Government-wide IT Accessibility Program at [section.508@gsa.gov](mailto:section.508@gsa.gov).
+
+[Section 508 of the Rehabilitation Act](https://www.access-board.gov/about/law/ra.html#section-508-federal-electronic-and-information-technology) requires access to electronic and information technology provided by the federal government. Federal agencies must ensure that this technology is accessible to employees and members of the public with disabilities, and applies to, but is not solely focused on, federal web pages on the Internet. More information can be found on the [Section 508 website](https://www.section508.gov/).
+
+For questions on the Board’s standards for information and communication technology (ICT) issued under Section 508 of the Rehabilitation Act, please contact [508@access-board.gov](mailto:508@access-board.gov). The Board also provides technical assistance on its accessibility guidelines and standards through its helpline at 1-202-272-0080, and by email at [ta@access-board.gov](mailto:ta@access-board.gov)
