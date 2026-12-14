@@ -37,9 +37,9 @@ Registrants will be able to submit questions in advance during the registration 
 
 ### Speakers
 
-- [Andrew Nielson, Director of the Government-wide IT Accessibility Program, Office of Government-wide Policy , General Services Administration](https://www.accessibilityonline.org/speakers/speaker.aspx?id=10823&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment)
-- [Kristen Smith-O'Connor , Senior ICT Accessibility Specialist, Office of Government-wide IT Accessibility Program, Office of Government-wide Policy, General Services Administration](https://www.accessibilityonline.org/speakers/speaker.aspx?id=11038&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment)
-- [Alex Wilson, Program Analyst, General Services Administration](https://www.accessibilityonline.org/speakers/speaker.aspx?id=11114&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment)
+- [Andrew Nielson](https://www.accessibilityonline.org/speakers/speaker.aspx?id=10823&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment), Director of the Government-wide IT Accessibility Program, Office of Government-wide Policy, General Services Administration
+- [Kristen Smith-O'Connor](https://www.accessibilityonline.org/speakers/speaker.aspx?id=11038&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment), Senior ICT Accessibility Specialist, Office of Government-wide IT Accessibility Program, Office of Government-wide Policy, General Services Administration
+- [Alex Wilson](https://www.accessibilityonline.org/speakers/speaker.aspx?id=11114&ret=Highlights%20from%20the%20FY26%20Governmentwide%20Section%20508%20Assessment), Program Analyst, General Services Administration
 
 ### Privacy Statement
 
