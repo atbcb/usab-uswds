@@ -36,7 +36,7 @@ Members of the Access Board meet quarterly. At the Board meetings, a public sess
 
 - January 25 - 27, 2027, Virtual
 - April 13 - 15, 2027, In-person, Nashville, TN
-- July 26 - 28, 2027, In-person, Washington, DC
+- July 19 - 21, 2027, In-person, Washington, DC
 - October 25 - 27, 2027, Virtual
 - January 24 - 26, 2028, Virtual
 - April 25 - 27, 2028, In-person, Boise and Sun Valley, ID
