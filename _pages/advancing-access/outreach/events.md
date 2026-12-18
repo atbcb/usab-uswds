@@ -39,7 +39,7 @@ Members of the Access Board meet quarterly. At the Board meetings, a public sess
 - July 19 - 21, 2027, In-person, Washington, DC
 - October 25 - 27, 2027, Virtual
 - January 24 - 26, 2028, Virtual
-- April 25 - 27, 2028, In-person, Washington, DC
+- April 24 - 26, 2028, In-person, Washington, DC
 - July 25 - 27, 2028, In-person, Boise and Sun Valley, ID
 - October 23 - 25, 2028, Virtual
 - January 29 - 31, 2029, Virtual
