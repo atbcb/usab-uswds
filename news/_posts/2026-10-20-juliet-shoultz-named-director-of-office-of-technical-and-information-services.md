@@ -6,7 +6,7 @@ excerpt: The Access Board’s Transportation Systems Engineer Juliet Shoultz has
 image: /images/uploads/juliet-shoultz-director-square.png.jpg
 image_alt_text: Juliet Shoultz headshot.
 image_border: true
-featured: true
+featured: false
 ---
 
 The Access Board’s Transportation Systems Engineer Juliet Shoultz has been named the new Director of the Office of Technical and Information Services (OTIS). In her new role, most recently held by Alison Levy, Shoultz will lead the Access Board’s team of Accessibility Specialists in developing accessible design guidelines and standards, providing technical assistance, and delivering training on access to the built environment, transportation vehicles, public rights-of-way, information and communication technology, and medical diagnostic equipment under [the Americans with Disabilities Act of 1990 (ADA)](https://www.access-board.gov/ada/) and other laws.
